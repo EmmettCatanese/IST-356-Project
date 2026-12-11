@@ -6,22 +6,32 @@ Buying a car is a large purchase. My project helps people buy a car. Kelly Blue 
 
 This project doesn't use a Docker container. Instead, were going to download a virtual enviornment as well as set up some of the dependencies so that way we can be sure the project works!
 
-For both Windows and Mac, start by going to the directory of the project. On Mac, this would be with Terminal. With Windows, it should be PowerShell
+For both Windows and Mac, start by going to the directory of the project. On Mac, this would be with Terminal. With Windows, it should be PowerShell. You can right click the folder and click "open in terminal" to easily open in terminal / powershell. 
 
 On Windows. Run each line below seperately. I do want to mention, I set this up on Mac so I am not entirely sure how great it runs on Windows or any common issues. I awknowledge this is the point of Docker containers!! Sorry!!
+
 py -m venv .venv
+
 .venv\Scripts\Activate.ps1
+
+(this step may result in an error. If you get an error saying it cannot be loaded because running scripts is disabled, run "Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass" to enable in that instance)
+
+
 pip install -r requirements.txt
+
 playwright install chromium
 
 On Mac. Run each line below seperately. 
 
 python3 -m venv .venv
+
 source .venv/bin/activate
+
 pip install -r requirements.txt
+
 playwright install chromium
 
-Now that we've got the dependencies set up, we can run the streamlit. The command for this is streamlit run streamlit_viz.py
+Now that we've got the dependencies set up, we can run the streamlit. The command for this is streamlit run streamlit.py
 
 ## About the Data
 The primary and practically only data source is from kbb.com. The scraper goes for two rounds. The first step is to crawl the site. This results in a cached html page of the website. This is through pydoll. Then, the site is scraped with playwright. This pulls up the cached site and scrapes the table that includes the car values off of the site. 
