@@ -1,0 +1,26 @@
+[
+    {
+        "Style": "LE Hatchback 4D",
+        "Trade-In Value": 12750,
+        "Private Party Value": 15000,
+        "Fair Purchase Price": 16800
+    },
+    {
+        "Style": "L Eco Hatchback 4D",
+        "Trade-In Value": 13400,
+        "Private Party Value": 16500,
+        "Fair Purchase Price": 17750
+    },
+    {
+        "Style": "XLE Hatchback 4D",
+        "Trade-In Value": 12350,
+        "Private Party Value": 16800,
+        "Fair Purchase Price": 18100
+    },
+    {
+        "Style": "Limited Hatchback 4D",
+        "Trade-In Value": 15950,
+        "Private Party Value": 17800,
+        "Fair Purchase Price": 19100
+    }
+]
